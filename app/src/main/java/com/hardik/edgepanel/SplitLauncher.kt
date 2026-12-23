@@ -8,7 +8,7 @@ import android.graphics.Rect
 import android.os.Handler
 import android.os.Looper
 import android.util.Log
-import android.view.accessibility.AccessibilityService
+import android.accessibilityservice.AccessibilityService
 
 /**
  * Opens two apps next to each other.
