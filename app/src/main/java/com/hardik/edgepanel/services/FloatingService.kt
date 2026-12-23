@@ -13,6 +13,7 @@ import android.view.View
 import android.view.WindowManager
 import androidx.recyclerview.widget.GridLayoutManager
 import androidx.recyclerview.widget.RecyclerView
+import com.hardik.edgepanel.AppInfo
 import com.hardik.edgepanel.InstalledApps
 import com.hardik.edgepanel.Notifications
 import com.hardik.edgepanel.Prefs
@@ -24,6 +25,12 @@ import kotlin.math.abs
  * Draggable bubble that opens a small, resizable window of app shortcuts on top of other apps.
  */
 class FloatingService : Service() {
+
+    companion object {
+        @Volatile
+        var isRunning: Boolean = false
+            private set
+    }
 
     private lateinit var windowManager: WindowManager
     private var bubbleView: View? = null
@@ -37,6 +44,7 @@ class FloatingService : Service() {
     override fun onCreate() {
         super.onCreate()
         windowManager = getSystemService(WINDOW_SERVICE) as WindowManager
+        isRunning = true
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -74,8 +82,11 @@ class FloatingService : Service() {
             PixelFormat.TRANSLUCENT
         )
         params.gravity = Gravity.TOP or Gravity.START
-        params.x = Prefs.floatingX(this, resources.displayMetrics.widthPixels - dp(80))
+        val metrics = resources.displayMetrics
+        params.x = Prefs.floatingX(this, metrics.widthPixels - dp(80))
+            .coerceIn(0, (metrics.widthPixels - size).coerceAtLeast(0))
         params.y = Prefs.floatingY(this, dp(400))
+            .coerceIn(0, (metrics.heightPixels - size).coerceAtLeast(0))
 
         var startRawX = 0f
         var startRawY = 0f
@@ -104,6 +115,8 @@ class FloatingService : Service() {
                 }
 
                 MotionEvent.ACTION_UP -> {
+                    params.x = params.x.coerceIn(0, (metrics.widthPixels - size).coerceAtLeast(0))
+                    params.y = params.y.coerceIn(0, (metrics.heightPixels - size).coerceAtLeast(0))
                     Prefs.setFloatingPosition(this, params.x, params.y)
                     if (!dragged) togglePanel()
                     true
@@ -113,8 +126,11 @@ class FloatingService : Service() {
             }
         }
 
-        if (runCatching { windowManager.addView(view, params) }.isSuccess) {
+        val added = runCatching { windowManager.addView(view, params) }
+        if (added.isSuccess) {
             bubbleView = view
+        } else {
+            android.widget.Toast.makeText(this, R.string.toast_overlay_needed, android.widget.Toast.LENGTH_LONG).show()
         }
     }
 
@@ -198,9 +214,27 @@ class FloatingService : Service() {
         panelParams = params
     }
 
-    private fun refreshApps() {
+    /**
+     * Apps for the panel. Chosen apps win; with nothing chosen the sidebar apps are
+     * used, and with neither the first apps on the phone, so the panel is never empty.
+     */
+    private fun panelApps(): List<AppInfo> {
+        val all = InstalledApps.load(this)
         val chosen = Prefs.floatingApps(this)
-        iconAdapter?.submit(InstalledApps.load(this).filter { it.pkg in chosen })
+        if (chosen.isNotEmpty()) {
+            val picked = all.filter { it.pkg in chosen }
+            if (picked.isNotEmpty()) return picked
+        }
+        val sidebar = Prefs.sidebarApps(this)
+        if (sidebar.isNotEmpty()) {
+            val picked = all.filter { it.pkg in sidebar }
+            if (picked.isNotEmpty()) return picked
+        }
+        return all.take(12)
+    }
+
+    private fun refreshApps() {
+        iconAdapter?.submit(panelApps())
     }
 
     private fun openPanel() {
@@ -223,17 +257,7 @@ class FloatingService : Service() {
     }
 
     private fun togglePanel() {
-        if (panelOpen) {
-            closePanel()
-            return
-        }
-        if (Prefs.floatingApps(this).isEmpty()) {
-            val intent = Intent(this, com.hardik.edgepanel.FloatingSettingsActivity::class.java)
-            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-            runCatching { startActivity(intent) }
-            return
-        }
-        openPanel()
+        if (panelOpen) closePanel() else openPanel()
     }
 
     override fun onDestroy() {
@@ -243,6 +267,7 @@ class FloatingService : Service() {
         }
         bubbleView = null
         panelView = null
+        isRunning = false
         super.onDestroy()
     }
 

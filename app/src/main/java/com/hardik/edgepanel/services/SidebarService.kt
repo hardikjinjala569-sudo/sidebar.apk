@@ -27,6 +27,12 @@ import kotlin.math.abs
  */
 class SidebarService : Service() {
 
+    companion object {
+        @Volatile
+        var isRunning: Boolean = false
+            private set
+    }
+
     private lateinit var windowManager: WindowManager
     private var handleView: View? = null
     private var panelView: View? = null
@@ -40,6 +46,7 @@ class SidebarService : Service() {
     override fun onCreate() {
         super.onCreate()
         windowManager = getSystemService(WINDOW_SERVICE) as WindowManager
+        isRunning = true
     }
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
@@ -186,6 +193,7 @@ class SidebarService : Service() {
         }
         handleView = null
         panelView = null
+        isRunning = false
         super.onDestroy()
     }
 

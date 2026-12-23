@@ -25,6 +25,10 @@ class AppWatchService : Service() {
     companion object {
         private const val TAG = "EdgePanel"
         private const val POLL_MS = 800L
+
+        @Volatile
+        var isRunning: Boolean = false
+            private set
     }
 
     private val handler = Handler(Looper.getMainLooper())
@@ -42,6 +46,7 @@ class AppWatchService : Service() {
     override fun onBind(intent: Intent?): IBinder? = null
 
     override fun onStartCommand(intent: Intent?, flags: Int, startId: Int): Int {
+        isRunning = true
         startAsForeground()
         handler.removeCallbacks(poller)
         handler.post(poller)
@@ -96,6 +101,7 @@ class AppWatchService : Service() {
 
     override fun onDestroy() {
         handler.removeCallbacks(poller)
+        isRunning = false
         super.onDestroy()
     }
 }

@@ -44,12 +44,17 @@ class MainActivity : AppCompatActivity() {
             startActivity(Intent(this, AppLockActivity::class.java))
         }
         binding.btnLanguage.setOnClickListener { showLanguageDialog() }
+        binding.btnDiagnostics.setOnClickListener {
+            startActivity(Intent(this, DiagnosticsActivity::class.java))
+        }
 
         askForNotifications()
     }
 
     override fun onResume() {
         super.onResume()
+        // A phone update or a background kill leaves the switches On with no overlay.
+        Services.startEnabled(this)
         refresh()
     }
 

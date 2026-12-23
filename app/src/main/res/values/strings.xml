@@ -110,6 +110,22 @@
     <string name="panel_close">Close</string>
     <string name="panel_empty">No apps chosen yet</string>
 
-    <string name="build_stamp">EdgePanel v1.0 · build 2026-12-23</string>
+    <string name="diag_title">Diagnostics</string>
+    <string name="diag_button">Check status</string>
+    <string name="diag_overlay">Display over other apps</string>
+    <string name="diag_accessibility">Accessibility service</string>
+    <string name="diag_usage">Usage access</string>
+    <string name="diag_sidebar">Sidebar service running</string>
+    <string name="diag_floating">Floating window service running</string>
+    <string name="diag_watch">App lock watcher running</string>
+    <string name="diag_freeform">Phone supports free-form split</string>
+    <string name="diag_battery">Battery optimisation ignored</string>
+    <string name="diag_stamp">Build</string>
+    <string name="diag_restart">Restart sidebar and floating window</string>
+    <string name="diag_battery_settings">Open battery settings</string>
+    <string name="diag_note">If a service says Off while its switch is On, the phone stopped it in the background. Turn on Auto-start for EdgePanel, set battery usage to Unrestricted, then press Restart above.</string>
+    <string name="split_action_recents">Open Recents now</string>
+    <string name="split_action_accessibility">Open accessibility settings</string>
+    <string name="build_stamp">EdgePanel v1.1 · build 2026-12-23</string>
     <string name="accessibility_description">Lets EdgePanel know when a locked app opens, so it can show the PIN screen.</string>
 </resources>

@@ -27,7 +27,13 @@ object SplitGuideOverlay {
 
     private val hide = Runnable { dismiss() }
 
-    fun show(context: Context, title: String, message: String) {
+    fun show(
+        context: Context,
+        title: String,
+        message: String,
+        actionLabel: String? = null,
+        onAction: (() -> Unit)? = null
+    ) {
         if (!PermissionHelper.hasOverlay(context)) {
             Toast.makeText(context, message, Toast.LENGTH_LONG).show()
             return
@@ -51,6 +57,17 @@ object SplitGuideOverlay {
         root.findViewById<TextView>(R.id.tvGuideTitle).text = title
         root.findViewById<TextView>(R.id.tvGuideMessage).text = message
         root.findViewById<View>(R.id.btnGuideClose).setOnClickListener { dismiss() }
+        val action = root.findViewById<TextView>(R.id.btnGuideAction)
+        if (actionLabel != null && onAction != null) {
+            action.text = actionLabel
+            action.visibility = View.VISIBLE
+            action.setOnClickListener {
+                runCatching { onAction() }
+                dismiss()
+            }
+        } else {
+            action.visibility = View.GONE
+        }
 
         if (runCatching { manager.addView(root, params) }.isSuccess) {
             view = root

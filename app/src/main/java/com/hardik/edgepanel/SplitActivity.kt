@@ -6,6 +6,8 @@ import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.hardik.edgepanel.databinding.ActivitySplitBinding
 import com.hardik.edgepanel.ui.AppPickerDialog
+import android.accessibilityservice.AccessibilityService
+import com.hardik.edgepanel.services.EdgeAccessibilityService
 import com.hardik.edgepanel.ui.SplitGuideOverlay
 
 /**
@@ -92,12 +94,31 @@ class SplitActivity : AppCompatActivity() {
     }
 
     private fun showGuide(firstName: String, secondName: String) {
+        val canOpenRecents = PermissionHelper.accessibilityEnabled(this)
         val steps = getString(R.string.split_guide_body, firstName, secondName)
-        val message = if (PermissionHelper.accessibilityEnabled(this)) {
+        val message = if (canOpenRecents) {
             steps
         } else {
             getString(R.string.split_no_accessibility) + "\n\n" + steps
         }
-        SplitGuideOverlay.show(this, getString(R.string.split_guide_title), message)
+        val actionLabel = if (canOpenRecents) {
+            getString(R.string.split_action_recents)
+        } else {
+            getString(R.string.split_action_accessibility)
+        }
+        SplitGuideOverlay.show(
+            this,
+            getString(R.string.split_guide_title),
+            message,
+            actionLabel
+        ) {
+            if (canOpenRecents) {
+                EdgeAccessibilityService.instance?.performGlobalAction(
+                    AccessibilityService.GLOBAL_ACTION_RECENTS
+                )
+            } else {
+                runCatching { startActivity(PermissionHelper.accessibilityIntent()) }
+            }
+        }
     }
 }

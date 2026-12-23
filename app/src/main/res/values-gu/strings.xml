@@ -110,6 +110,22 @@
     <string name="panel_close">બંધ</string>
     <string name="panel_empty">હજી કોઈ એપ પસંદ કરેલી નથી</string>
 
-    <string name="build_stamp">EdgePanel v1.0 · બિલ્ડ 2026-12-23</string>
+    <string name="diag_title">ડાયગ્નોસ્ટિક્સ</string>
+    <string name="diag_button">સ્થિતિ તપાસો</string>
+    <string name="diag_overlay">બીજી એપ ઉપર દર્શાવો</string>
+    <string name="diag_accessibility">એક્સેસિબિલિટી સેવા</string>
+    <string name="diag_usage">યુસેજ એક્સેસ</string>
+    <string name="diag_sidebar">સાઇડબાર સેવા ચાલુ છે</string>
+    <string name="diag_floating">ફ્લોટિંગ વિન્ડો સેવા ચાલુ છે</string>
+    <string name="diag_watch">એપ લોક દેખરેખ ચાલુ છે</string>
+    <string name="diag_freeform">ફોન ફ્રી-ફોર્મ સ્પ્લિટ સપોર્ટ કરે છે</string>
+    <string name="diag_battery">બેટરી ઓપ્ટિમાઇઝેશન બંધ છે</string>
+    <string name="diag_stamp">બિલ્ડ</string>
+    <string name="diag_restart">સાઇડબાર અને ફ્લોટિંગ વિન્ડો ફરી ચાલુ કરો</string>
+    <string name="diag_battery_settings">બેટરી સેટિંગ ખોલો</string>
+    <string name="diag_note">જો સ્વિચ ચાલુ હોય અને સેવા બંધ દેખાય, તો ફોન ઓ સેવા બેકગ્રાઉન્ડમાં બંધ કરે છે. EdgePanel માટે ઓટો-સ્ટાર્ટ ચાલુ કરો, બેટરી વપરાશ અનલિમિટેડ કરો, પછી ઉપરનું ફરી ચાલુ કરો દબાવો.</string>
+    <string name="split_action_recents">રીસન્ટ્સ હમણાં ખોલો</string>
+    <string name="split_action_accessibility">એક્સેસિબિલિટી સેટિંગ ખોલો</string>
+    <string name="build_stamp">EdgePanel v1.1 · બિલ્ડ 2026-12-23</string>
     <string name="accessibility_description">લોક કરેલી એપ ખૂલે ત્યારે EdgePanel ને જાણ કરે છે, જેથી પિન સ્ક્રીન બતાવી શકાય.</string>
 </resources>
