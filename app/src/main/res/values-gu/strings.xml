@@ -58,6 +58,7 @@
     <string name="split_failed">એક એપ ખૂલી શકી નહીં.</string>
     <string name="split_need_apps">પહેલા બંને એપ પસંદ કરો.</string>
     <string name="split_guide_title">સ્પ્લિટ પૂરું કરો</string>
+    <string name="split_no_accessibility">એક્સેસિબિલિટી સેવા બંધ છે, તેથી રીસન્ટ્સ જાતે ખોલો: સ્ક્રીનના તળિયેથી ઉપર સ્વાઇપ કરીને થોભો.</string>
     <string name="split_guide_body">1. રીસન્ટ્સમાં %1$s ના કાર્ડ પર લાંબો દબાવો.\n2. સ્પ્લિટ સ્ક્રીન દબાવો.\n3. બીજી એપ તરીકે %2$s પસંદ કરો.\n\nજો તમારા ફોનમાં સ્પ્લિટ સ્ક્રીન ન હોય તો ફ્લોટિંગ વિન્ડો વાપરો.</string>
 
     <string name="lock_title">એપ લોક</string>

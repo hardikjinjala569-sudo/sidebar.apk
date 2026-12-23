@@ -58,6 +58,7 @@
     <string name="split_failed">One of the apps could not be opened.</string>
     <string name="split_need_apps">Choose both apps first.</string>
     <string name="split_guide_title">Finish the split</string>
+    <string name="split_no_accessibility">The accessibility service is off, so open Recents yourself: swipe up from the bottom of the screen and hold.</string>
     <string name="split_guide_body">1. Long-press the card of %1$s in Recents.\n2. Tap Split screen.\n3. Choose %2$s as the second app.\n\nIf your phone has no split screen, use the floating window instead.</string>
 
     <string name="lock_title">App lock</string>

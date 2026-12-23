@@ -44,7 +44,7 @@ object SplitLauncher {
         if (service != null) {
             Handler(Looper.getMainLooper()).postDelayed({
                 runCatching { service.performGlobalAction(AccessibilityService.GLOBAL_ACTION_RECENTS) }
-            }, 900)
+            }, 1200)
         }
         return MODE_GUIDED
     }

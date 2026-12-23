@@ -10,5 +10,5 @@
         android:background="@drawable/bg_bubble"
         android:contentDescription="@string/floating_title"
         android:padding="14dp"
-        android:src="@drawable/ic_notification" />
+        android:src="@drawable/ic_bubble" />
 </FrameLayout>

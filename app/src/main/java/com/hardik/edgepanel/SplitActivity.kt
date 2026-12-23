@@ -3,10 +3,10 @@ package com.hardik.edgepanel
 import android.content.Context
 import android.os.Bundle
 import android.widget.Toast
-import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import com.hardik.edgepanel.databinding.ActivitySplitBinding
 import com.hardik.edgepanel.ui.AppPickerDialog
+import com.hardik.edgepanel.ui.SplitGuideOverlay
 
 /**
  * Picks two apps and asks [SplitLauncher] to open them together.
@@ -92,16 +92,12 @@ class SplitActivity : AppCompatActivity() {
     }
 
     private fun showGuide(firstName: String, secondName: String) {
+        val steps = getString(R.string.split_guide_body, firstName, secondName)
         val message = if (PermissionHelper.accessibilityEnabled(this)) {
-            getString(R.string.split_guide_body, firstName, secondName)
+            steps
         } else {
-            getString(R.string.split_started_guided, firstName, secondName) + "\n\n" +
-                getString(R.string.split_guide_body, firstName, secondName)
+            getString(R.string.split_no_accessibility) + "\n\n" + steps
         }
-        AlertDialog.Builder(this)
-            .setTitle(R.string.split_guide_title)
-            .setMessage(message)
-            .setPositiveButton(R.string.btn_done, null)
-            .show()
+        SplitGuideOverlay.show(this, getString(R.string.split_guide_title), message)
     }
 }
