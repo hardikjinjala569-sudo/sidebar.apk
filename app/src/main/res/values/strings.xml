@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EdgePanel</string>
+    <string name="home_subtitle">Sidebar, split screen, floating window and app lock in one app.</string>
+
+    <string name="feature_sidebar_title">Sidebar</string>
+    <string name="feature_sidebar_desc">A thin handle on the screen edge that slides out your favourite apps.</string>
+    <string name="feature_split_title">Split screen</string>
+    <string name="feature_split_desc">Pick two apps and open them side by side.</string>
+    <string name="feature_floating_title">Floating window</string>
+    <string name="feature_floating_desc">A draggable, resizable panel that stays over other apps.</string>
+    <string name="feature_lock_title">App lock</string>
+    <string name="feature_lock_desc">Protect the apps you choose with a PIN.</string>
+
+    <string name="btn_open">Open</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_done">Done</string>
+    <string name="btn_swap">Swap apps</string>
+    <string name="btn_start_split">Start split screen</string>
+    <string name="btn_pick_app">Choose app</string>
+    <string name="btn_set_pin">Set PIN</string>
+    <string name="btn_change_pin">Change PIN</string>
+    <string name="btn_enable_accessibility">Enable accessibility service</string>
+    <string name="btn_usage_access">Enable usage access</string>
+    <string name="btn_lock_all">Lock everything now</string>
+
+    <string name="status_on">On</string>
+    <string name="status_off">Off</string>
+    <string name="status_not_set">Not set up</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_needs_permission">Permission needed</string>
+    <string name="status_pin_set">PIN is set</string>
+    <string name="status_pin_not_set">No PIN set yet</string>
+    <string name="status_no_apps">No apps locked yet</string>
+    <string name="status_active">Active</string>
+
+    <string name="sidebar_title">Sidebar</string>
+    <string name="sidebar_enable">Show sidebar handle</string>
+    <string name="sidebar_side">Screen edge</string>
+    <string name="sidebar_side_left">Left</string>
+    <string name="sidebar_side_right">Right</string>
+    <string name="sidebar_apps">Apps in the sidebar</string>
+    <string name="sidebar_hint">Tap the apps you want in the sidebar. The handle stays on top of other apps.</string>
+    <string name="sidebar_overlay_needed">Allow display over other apps to use the sidebar.</string>
+
+    <string name="floating_title">Floating window</string>
+    <string name="floating_enable">Show floating bubble</string>
+    <string name="floating_apps">Apps in the floating window</string>
+    <string name="floating_size">Window size</string>
+    <string name="floating_hint">Drag the bubble anywhere. Tap it to open the panel; drag the corner to resize.</string>
+
+    <string name="split_title">Split screen</string>
+    <string name="split_app1">First app</string>
+    <string name="split_app2">Second app</string>
+    <string name="split_note">Android only divides the screen itself on phones that support free-form windows. On other phones this opens your first app, opens Recents for you and shows the two steps that finish the split.</string>
+    <string name="split_started_freeform">Opening both apps side by side.</string>
+    <string name="split_started_guided">Opened %1$s. Recents is opening now: long-press its card, tap Split screen, then choose %2$s.</string>
+    <string name="split_failed">One of the apps could not be opened.</string>
+    <string name="split_need_apps">Choose both apps first.</string>
+    <string name="split_guide_title">Finish the split</string>
+    <string name="split_guide_body">1. Long-press the card of %1$s in Recents.\n2. Tap Split screen.\n3. Choose %2$s as the second app.\n\nIf your phone has no split screen, use the floating window instead.</string>
+
+    <string name="lock_title">App lock</string>
+    <string name="lock_apps">Apps to lock</string>
+    <string name="lock_how">The lock screen appears whenever a locked app comes to the front. EdgePanel needs the accessibility service or usage access to know which app is open.</string>
+    <string name="lock_accessibility_on">Accessibility service is on</string>
+    <string name="lock_accessibility_off">Accessibility service is off</string>
+    <string name="lock_usage_on">Usage access is on</string>
+    <string name="lock_usage_off">Usage access is off</string>
+    <string name="lock_pin_dialog_title">Set a 4 to 6 digit PIN</string>
+    <string name="lock_pin_confirm_title">Enter the same PIN again</string>
+    <string name="lock_pin_mismatch">The two PINs do not match.</string>
+    <string name="lock_pin_too_short">Use at least 4 digits.</string>
+    <string name="lock_pin_saved">PIN saved.</string>
+    <string name="lock_all_locked">All locked apps are locked again.</string>
+
+    <string name="lock_screen_title">Locked</string>
+    <string name="lock_enter_pin">Enter your PIN</string>
+    <string name="lock_wrong_pin">Wrong PIN</string>
+    <string name="lock_unlock">Unlock</string>
+
+    <string name="language">Language</string>
+    <string name="language_english">English</string>
+    <string name="language_gujarati">Gujarati</string>
+
+    <string name="how_title">How it works</string>
+    <string name="how_body">1. Allow display over other apps.\n2. Turn on the sidebar or the floating window.\n3. For app lock, set a PIN and enable the accessibility service.\n4. For split screen, choose two apps and press Start split screen.</string>
+
+    <string name="permissions_title">Permissions</string>
+    <string name="permissions_body">Display over other apps (sidebar, floating window, lock screen). App lock also needs the accessibility service or usage access.</string>
+
+    <string name="pick_app_title">Choose an app</string>
+
+    <string name="notif_channel_name">EdgePanel services</string>
+    <string name="notif_channel_desc">Keeps the sidebar, floating window and app lock running.</string>
+    <string name="notif_sidebar_title">Sidebar is running</string>
+    <string name="notif_sidebar_text">Tap to change your sidebar apps.</string>
+    <string name="notif_floating_title">Floating window is running</string>
+    <string name="notif_floating_text">Tap to change floating window settings.</string>
+    <string name="notif_watch_title">App lock is watching</string>
+    <string name="notif_watch_text">Locked apps will ask for your PIN.</string>
+
+    <string name="toast_overlay_needed">Display over other apps is not allowed.</string>
+    <string name="toast_no_apps">Pick at least one app.</string>
+    <string name="toast_accessibility_needed">Enable the accessibility service first.</string>
+
+    <string name="panel_apps">Apps</string>
+    <string name="panel_edit">Edit</string>
+    <string name="panel_close">Close</string>
+    <string name="panel_empty">No apps chosen yet</string>
+
+    <string name="build_stamp">EdgePanel v1.0 · build 2026-12-23</string>
+    <string name="accessibility_description">Lets EdgePanel know when a locked app opens, so it can show the PIN screen.</string>
+</resources>

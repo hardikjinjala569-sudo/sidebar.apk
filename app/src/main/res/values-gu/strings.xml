@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">EdgePanel</string>
+    <string name="home_subtitle">સાઇડબાર, સ્પ્લિટ સ્ક્રીન, ફ્લોટિંગ વિન્ડો અને એપ લોક — એક જ એપમાં.</string>
+
+    <string name="feature_sidebar_title">સાઇડબાર</string>
+    <string name="feature_sidebar_desc">સ્ક્રીનની કિનારે પાતળું હેન્ડલ, જે ખેંચીને તમારી મનપસંદ એપ્સ ખોલે છે.</string>
+    <string name="feature_split_title">સ્પ્લિટ સ્ક્રીન</string>
+    <string name="feature_split_desc">બે એપ પસંદ કરો અને બંને બાજુ-બાજુ ખોલો.</string>
+    <string name="feature_floating_title">ફ્લોટિંગ વિન્ડો</string>
+    <string name="feature_floating_desc">બીજી એપ ઉપર તરતી, ખસેડી શકાય અને મોટી-નાની કરી શકાય એવી વિન્ડો.</string>
+    <string name="feature_lock_title">એપ લોક</string>
+    <string name="feature_lock_desc">પસંદ કરેલી એપ્સને પિનથી સુરક્ષિત કરો.</string>
+
+    <string name="btn_open">ખોલો</string>
+    <string name="btn_back">પાછળ</string>
+    <string name="btn_done">થઈ ગયું</string>
+    <string name="btn_swap">એપ બદલો</string>
+    <string name="btn_start_split">સ્પ્લિટ સ્ક્રીન શરૂ કરો</string>
+    <string name="btn_pick_app">એપ પસંદ કરો</string>
+    <string name="btn_set_pin">પિન સેટ કરો</string>
+    <string name="btn_change_pin">પિન બદલો</string>
+    <string name="btn_enable_accessibility">એક્સેસિબિલિટી સેવા ચાલુ કરો</string>
+    <string name="btn_usage_access">યુસેજ એક્સેસ ચાલુ કરો</string>
+    <string name="btn_lock_all">હમણાં જ બધું લોક કરો</string>
+
+    <string name="status_on">ચાલુ</string>
+    <string name="status_off">બંધ</string>
+    <string name="status_not_set">સેટ થયું નથી</string>
+    <string name="status_ready">તૈયાર</string>
+    <string name="status_needs_permission">પરવાનગી જોઈએ</string>
+    <string name="status_pin_set">પિન સેટ છે</string>
+    <string name="status_pin_not_set">હજી પિન સેટ નથી</string>
+    <string name="status_no_apps">હજી કોઈ એપ લોક નથી</string>
+    <string name="status_active">સક્રિય</string>
+
+    <string name="sidebar_title">સાઇડબાર</string>
+    <string name="sidebar_enable">સાઇડબાર હેન્ડલ બતાવો</string>
+    <string name="sidebar_side">સ્ક્રીનની કિનાર</string>
+    <string name="sidebar_side_left">ડાબી</string>
+    <string name="sidebar_side_right">જમણી</string>
+    <string name="sidebar_apps">સાઇડબારમાં એપ્સ</string>
+    <string name="sidebar_hint">જે એપ્સ સાઇડબારમાં જોઈએ તેના પર ટેપ કરો. હેન્ડલ બીજી એપ ઉપર રહે છે.</string>
+    <string name="sidebar_overlay_needed">સાઇડબાર વાપરવા માટે બીજી એપ ઉપર દર્શાવવાની પરવાનગી આપો.</string>
+
+    <string name="floating_title">ફ્લોટિંગ વિન્ડો</string>
+    <string name="floating_enable">ફ્લોટિંગ બબલ બતાવો</string>
+    <string name="floating_apps">ફ્લોટિંગ વિન્ડોમાં એપ્સ</string>
+    <string name="floating_size">વિન્ડોનું કદ</string>
+    <string name="floating_hint">બબલને ગમે ત્યાં ખસેડો. પેનલ ખોલવા ટેપ કરો; મોટી-નાની કરવા ખૂણેથી ખેંચો.</string>
+
+    <string name="split_title">સ્પ્લિટ સ્ક્રીન</string>
+    <string name="split_app1">પહેલી એપ</string>
+    <string name="split_app2">બીજી એપ</string>
+    <string name="split_note">એન્ડ્રોઇડ ફક્ત એ ફોનમાં સ્ક્રીન જાતે વિભાજિત કરે છે જે ફ્રી-ફોર્મ વિન્ડો સપોર્ટ કરે છે. બીજા ફોનમાં એપ તમારી પહેલી એપ ખોલશે, રીસન્ટ્સ ખોલશે અને બાકીના બે સ્ટેપ બતાવશે.</string>
+    <string name="split_started_freeform">બંને એપ બાજુ-બાજુ ખૂલી રહી છે.</string>
+    <string name="split_started_guided">%1$s ખૂલી ગઈ. રીસન્ટ્સ ખૂલી રહ્યું છે: તેના કાર્ડ પર લાંબો દબાવો, સ્પ્લિટ સ્ક્રીન દબાવો, પછી %2$s પસંદ કરો.</string>
+    <string name="split_failed">એક એપ ખૂલી શકી નહીં.</string>
+    <string name="split_need_apps">પહેલા બંને એપ પસંદ કરો.</string>
+    <string name="split_guide_title">સ્પ્લિટ પૂરું કરો</string>
+    <string name="split_guide_body">1. રીસન્ટ્સમાં %1$s ના કાર્ડ પર લાંબો દબાવો.\n2. સ્પ્લિટ સ્ક્રીન દબાવો.\n3. બીજી એપ તરીકે %2$s પસંદ કરો.\n\nજો તમારા ફોનમાં સ્પ્લિટ સ્ક્રીન ન હોય તો ફ્લોટિંગ વિન્ડો વાપરો.</string>
+
+    <string name="lock_title">એપ લોક</string>
+    <string name="lock_apps">લોક કરવાની એપ્સ</string>
+    <string name="lock_how">લોક કરેલી એપ સામે આવે ત્યારે લોક સ્ક્રીન ખૂલે છે. કઈ એપ ખૂલી છે તે જાણવા એક્સેસિબિલિટી સેવા અથવા યુસેજ એક્સેસ જોઈએ.</string>
+    <string name="lock_accessibility_on">એક્સેસિબિલિટી સેવા ચાલુ છે</string>
+    <string name="lock_accessibility_off">એક્સેસિબિલિટી સેવા બંધ છે</string>
+    <string name="lock_usage_on">યુસેજ એક્સેસ ચાલુ છે</string>
+    <string name="lock_usage_off">યુસેજ એક્સેસ બંધ છે</string>
+    <string name="lock_pin_dialog_title">4 થી 6 આંકડાનો પિન સેટ કરો</string>
+    <string name="lock_pin_confirm_title">એ જ પિન ફરી દાખલ કરો</string>
+    <string name="lock_pin_mismatch">બંને પિન મળતા નથી.</string>
+    <string name="lock_pin_too_short">ઓછામાં ઓછા 4 આંકડા વાપરો.</string>
+    <string name="lock_pin_saved">પિન સેવ થઈ ગયો.</string>
+    <string name="lock_all_locked">બધી લોક કરેલી એપ ફરી લોક થઈ ગઈ.</string>
+
+    <string name="lock_screen_title">લોક છે</string>
+    <string name="lock_enter_pin">તમારો પિન દાખલ કરો</string>
+    <string name="lock_wrong_pin">ખોટો પિન</string>
+    <string name="lock_unlock">ખોલો</string>
+
+    <string name="language">ભાષા</string>
+    <string name="language_english">English</string>
+    <string name="language_gujarati">ગુજરાતી</string>
+
+    <string name="how_title">કેવી રીતે વાપરવું</string>
+    <string name="how_body">1. બીજી એપ ઉપર દર્શાવવાની પરવાનગી આપો.\n2. સાઇડબાર કે ફ્લોટિંગ વિન્ડો ચાલુ કરો.\n3. એપ લોક માટે પિન સેટ કરો અને એક્સેસિબિલિટી સેવા ચાલુ કરો.\n4. સ્પ્લિટ સ્ક્રીન માટે બે એપ પસંદ કરો.</string>
+
+    <string name="permissions_title">પરવાનગીઓ</string>
+    <string name="permissions_body">બીજી એપ ઉપર દર્શાવો (સાઇડબાર, ફ્લોટિંગ વિન્ડો, લોક સ્ક્રીન). એપ લોક માટે એક્સેસિબિલિટી સેવા અથવા યુસેજ એક્સેસ પણ જોઈએ.</string>
+
+    <string name="pick_app_title">એપ પસંદ કરો</string>
+
+    <string name="notif_channel_name">EdgePanel સેવાઓ</string>
+    <string name="notif_channel_desc">સાઇડબાર, ફ્લોટિંગ વિન્ડો અને એપ લોક ચાલુ રાખે છે.</string>
+    <string name="notif_sidebar_title">સાઇડબાર ચાલુ છે</string>
+    <string name="notif_sidebar_text">સાઇડબારની એપ્સ બદલવા ટેપ કરો.</string>
+    <string name="notif_floating_title">ફ્લોટિંગ વિન્ડો ચાલુ છે</string>
+    <string name="notif_floating_text">ફ્લોટિંગ વિન્ડોની સેટિંગ બદલવા ટેપ કરો.</string>
+    <string name="notif_watch_title">એપ લોક દેખરેખ રાખે છે</string>
+    <string name="notif_watch_text">લોક કરેલી એપ તમારો પિન માંગશે.</string>
+
+    <string name="toast_overlay_needed">બીજી એપ ઉપર દર્શાવવાની પરવાનગી નથી.</string>
+    <string name="toast_no_apps">ઓછામાં ઓછી એક એપ પસંદ કરો.</string>
+    <string name="toast_accessibility_needed">પહેલા એક્સેસિબિલિટી સેવા ચાલુ કરો.</string>
+
+    <string name="panel_apps">એપ્સ</string>
+    <string name="panel_edit">બદલો</string>
+    <string name="panel_close">બંધ</string>
+    <string name="panel_empty">હજી કોઈ એપ પસંદ કરેલી નથી</string>
+
+    <string name="build_stamp">EdgePanel v1.0 · બિલ્ડ 2026-12-23</string>
+    <string name="accessibility_description">લોક કરેલી એપ ખૂલે ત્યારે EdgePanel ને જાણ કરે છે, જેથી પિન સ્ક્રીન બતાવી શકાય.</string>
+</resources>
