@@ -1,4 +1,4 @@
-# EdgePanel
+# sidebar.apk · EdgePanel
 
 An Android app that puts four phone features in one place: a **screen-edge sidebar**, **split screen**,
 a **floating window**, and an **app lock**. The interface is in English and Gujarati, switchable from the
